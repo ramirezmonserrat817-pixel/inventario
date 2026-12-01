@@ -1,0 +1,114 @@
+:root {
+    --bg-deep: #090b16;
+    --bg-card: #11152c;
+    --purple-neon: #8a2be2;
+    --purple-dark: #4b1d78;
+    --blue-tech: #2563eb;
+    --cyan-glow: #00f0ff;
+    --text-main: #e2e8f0;
+    --text-muted: #8b9bb4;
+}
+
+body {
+    background-color: var(--bg-deep);
+    background-image: 
+        radial-gradient(circle at 15% 20%, rgba(138, 43, 226, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(37, 99, 235, 0.15) 0%, transparent 40%);
+    color: var(--text-main);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+}
+
+.text-glow {
+    background: linear-gradient(90deg, var(--cyan-glow), var(--purple-neon));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 25px rgba(138, 43, 226, 0.3);
+}
+
+.text-muted-tech {
+    color: var(--text-muted);
+}
+
+.dusk-card {
+    background: rgba(17, 21, 44, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(138, 43, 226, 0.3);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.dusk-card-header {
+    background: linear-gradient(90deg, rgba(75, 29, 120, 0.4), rgba(37, 99, 235, 0.2));
+    border-bottom: 1px solid rgba(138, 43, 226, 0.3);
+    color: #fff;
+    padding: 1rem 1.25rem;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+.dusk-input {
+    background-color: rgba(9, 11, 22, 0.7);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    color: var(--text-main);
+    transition: all 0.3s ease;
+}
+
+.dusk-input:focus {
+    background-color: rgba(9, 11, 22, 0.95);
+    border-color: var(--cyan-glow);
+    box-shadow: 0 0 12px rgba(0, 240, 255, 0.25);
+    color: #fff;
+}
+
+.btn-dusk-tech {
+    background: linear-gradient(135deg, var(--blue-tech), var(--purple-neon));
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    padding: 0.65rem 1.2rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(138, 43, 226, 0.35);
+}
+
+.btn-dusk-tech:hover {
+    background: linear-gradient(135deg, #3b82f6, #9d4edd);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 240, 255, 0.4);
+    color: #fff;
+}
+
+.btn-dusk-edit {
+    background: linear-gradient(135deg, #0ea5e9, #00f0ff);
+    color: #090b16;
+    font-weight: 700;
+}
+
+.dusk-table {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--text-main);
+    --bs-table-hover-bg: rgba(138, 43, 226, 0.12);
+    border-color: rgba(138, 43, 226, 0.2);
+}
+
+.dusk-table thead th {
+    color: var(--cyan-glow);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid rgba(138, 43, 226, 0.4);
+}
+
+.badge-tech {
+    background: rgba(0, 240, 255, 0.15);
+    color: var(--cyan-glow);
+    border: 1px solid rgba(0, 240, 255, 0.4);
+    font-weight: 500;
+}
+
+.badge-categoria {
+    background: rgba(138, 43, 226, 0.25);
+    color: #d8b4fe;
+    border: 1px solid rgba(138, 43, 226, 0.5);
+}
